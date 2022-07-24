@@ -1,1 +1,0 @@
-Services involved in the `front-end` namespace
